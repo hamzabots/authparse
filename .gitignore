@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# GeoLite2 databases are licensed by MaxMind - fetch your own, see README
+*.mmdb
+GeoLite2-*.tar.gz
+
+# Generated alert feeds
+*.jsonl

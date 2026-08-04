@@ -1,0 +1,5 @@
+2026-08-04T03:17:15.204871+00:00 web01 sshd[9188]: Invalid user test from 203.0.113.44 port 52001
+2026-08-04T03:17:15.331902+00:00 web01 sshd[9188]: Failed password for invalid user test from 203.0.113.44 port 52001 ssh2
+2026-08-04T03:17:20.881204+00:00 web01 sshd[9190]: Failed password for root from 203.0.113.44 port 52044 ssh2
+2026-08-04T03:18:01.115003+00:00 web01 sshd[9200]: Accepted password for root from 203.0.113.44 port 52140 ssh2
+<38>Aug  4 03:19:02 web01 sshd[9210]: Failed password for root from 198.51.100.9 port 22 ssh2
